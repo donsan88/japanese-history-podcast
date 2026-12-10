@@ -486,10 +486,27 @@
   .c-empty p{margin:6px 0;font-size:15px}
   .c-empty button{margin-top:10px;padding:10px 20px;min-height:44px;border:1px solid var(--red);border-radius:999px;background:var(--card);color:var(--red);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
   .c-foot-note{font-size:12.5px;color:var(--text-3);line-height:1.75;margin:22px 2px 0}
+  /* ---------- Next queue (次の本編キュー) ---------- */
+  .queue-section{padding-top:18px}
+  .queue-groups{display:flex;flex-direction:column;gap:12px;margin-top:2px}
+  .queue-group{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px 10px}
+  .queue-group h3{margin:0 0 4px;font-size:16px;font-weight:800;line-height:1.45}
+  .queue-list{list-style:none;margin:0;padding:0}
+  .queue-list li{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-top:1px dashed var(--line)}
+  .queue-list li:first-child{border-top:none}
+  .q-num{flex:0 0 26px;width:26px;height:26px;border-radius:999px;background:var(--red-tint);border:1px solid var(--red-tint-2);color:var(--red);font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;transform:translateY(4px)}
+  .q-dot{flex:0 0 8px;width:8px;height:8px;border-radius:999px;background:var(--red);transform:translateY(-1px)}
+  .q-line{flex:1;min-width:0;font-size:15px;line-height:1.55;overflow-wrap:anywhere}
+  .q-title{font-weight:700}
+  .q-status{color:var(--text-2);font-size:13.5px}
+  .q-status::before{content:"／";margin:0 2px;color:var(--text-3)}
+  .queue-note{font-size:12.5px;color:var(--text-2);line-height:1.65;margin:2px 0 8px}
   @media (max-width:560px){
     .c-summary{grid-template-columns:1fr 1fr}
     .c-row{padding:12px}
     .c-title{font-size:15px}
+    .queue-group{padding:14px 14px 8px}
+    .q-line{font-size:14.5px}
   }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
@@ -1018,7 +1035,49 @@
 <div id="panel-contents" role="tabpanel" aria-labelledby="tabContents" hidden>
 <div class="contents-main">
 
-  <section style="padding-top:18px">
+  <section class="queue-section" aria-labelledby="queueHeading">
+    <div class="sec-head"><h2 id="queueHeading">次の本編キュー</h2><span class="count">制作・配信の順番</span></div>
+    <p class="sec-desc">次に作って、次に出す本編の順番です。直近の配信予定から、作り直し、既存原稿からの本編化までを並べています。</p>
+    <div class="queue-groups">
+      <div class="queue-group">
+        <h3>直近の配信予定</h3>
+        <ul class="queue-list">
+          <li><span class="q-dot" aria-hidden="true"></span><span class="q-line"><span class="q-title">島原の本編</span><span class="q-status">作り直し中、12月17日 07:00公開予定</span></span></li>
+          <li><span class="q-dot" aria-hidden="true"></span><span class="q-line"><span class="q-title">赤穂・寺坂ショート</span><span class="q-status">12月14日公開予約済み</span></span></li>
+          <li><span class="q-dot" aria-hidden="true"></span><span class="q-line"><span class="q-title">SHOGUNの菊と花魁の仕組み</span><span class="q-status">台本と動画は完成、確認待ち</span></span></li>
+          <li><span class="q-dot" aria-hidden="true"></span><span class="q-line"><span class="q-title">首実検</span><span class="q-status">切腹6本セットの後、来年3月に再公開</span></span></li>
+        </ul>
+      </div>
+      <div class="queue-group">
+        <h3>SHOGUN長尺7本の作り直し（順番固定）</h3>
+        <ol class="queue-list">
+          <li><span class="q-num" aria-hidden="true">1</span><span class="q-line"><span class="q-title">家康</span><span class="q-status">制作中</span></span></li>
+          <li><span class="q-num" aria-hidden="true">2</span><span class="q-line"><span class="q-title">関ケ原 前編</span></span></li>
+          <li><span class="q-num" aria-hidden="true">3</span><span class="q-line"><span class="q-title">淀殿</span></span></li>
+          <li><span class="q-num" aria-hidden="true">4</span><span class="q-line"><span class="q-title">関ケ原 後編</span></span></li>
+          <li><span class="q-num" aria-hidden="true">5</span><span class="q-line"><span class="q-title">二条城の会見</span></span></li>
+          <li><span class="q-num" aria-hidden="true">6</span><span class="q-line"><span class="q-title">方広寺の鐘の銘</span></span></li>
+          <li><span class="q-num" aria-hidden="true">7</span><span class="q-line"><span class="q-title">大坂の陣</span></span></li>
+        </ol>
+        <p class="queue-note">※既存の備蓄7本は未公開のまま置き、作り直しができ次第差し替えます</p>
+      </div>
+      <div class="queue-group">
+        <h3>既存原稿からの本編化（約15本の次期在庫、着手順）</h3>
+        <ol class="queue-list">
+          <li><span class="q-num" aria-hidden="true">1</span><span class="q-line"><span class="q-title">神仏習合</span><span class="q-status">台本ドラフト完成</span></span></li>
+          <li><span class="q-num" aria-hidden="true">2</span><span class="q-line"><span class="q-title">菅原道真（2本）</span></span></li>
+          <li><span class="q-num" aria-hidden="true">3</span><span class="q-line"><span class="q-title">御霊信仰（1本）</span></span></li>
+          <li><span class="q-num" aria-hidden="true">4</span><span class="q-line"><span class="q-title">崇徳天皇</span><span class="q-status">既存台本を採用</span></span></li>
+          <li><span class="q-num" aria-hidden="true">5</span><span class="q-line"><span class="q-title">祟りの意味（2本）</span></span></li>
+          <li><span class="q-num" aria-hidden="true">6</span><span class="q-line"><span class="q-title">雪女（1本）</span></span></li>
+          <li><span class="q-num" aria-hidden="true">7</span><span class="q-line"><span class="q-title">天狗（2本）</span></span></li>
+          <li><span class="q-num" aria-hidden="true">8</span><span class="q-line"><span class="q-title">三種の神器（5〜6本のミニシリーズ）</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
     <div class="sec-head"><h2>既存コンテンツ</h2><span class="count" id="contentsTotalCount">全56件</span></div>
     <p class="sec-desc">これまでに作った原稿・記事・本の在庫一覧です。区分ごとに「あと何をすれば表に出せるか」と「次の行き先（担当部屋）」が分かります。</p>
     <h3 style="margin:14px 0 10px;font-size:15px;font-weight:800">在庫サマリー</h3>
