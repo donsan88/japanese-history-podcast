@@ -5,7 +5,7 @@
     <link>https://egui-jp.com/</link>
     <atom:link href="https://donsan88.github.io/japanese-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:00:00 +0900</lastBuildDate>
     <description>ENN | Egui News Network reports from Japan on the side of Japanese history and culture that schools never teach: the plots, the scandals, the executions and the quiet deals behind the beautiful image of Japan. If you love Japan, this is the Japan behind the postcard, told straight in plain English. Read the full stories on Substack, and get the collected editions as books on Amazon.</description>
     <itunes:author>ENN | Egui News Network</itunes:author>
     <itunes:owner><itunes:name>Egui Japan</itunes:name><itunes:email>donsan88@gmail.com</itunes:email></itunes:owner>
@@ -13,6 +13,19 @@
     <itunes:category text="History"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+<item>
+  <title>The Real Toranaga: Tokugawa Ieyasu, the Hostage Who Took Japan</title>
+  <description>He was a hostage at eight years old, a servant to men he despised, and silent for decades while others took the glory. Tokugawa Ieyasu, the real man behind Lord Toranaga in SHOGUN, waited sixty years, then designed the system that kept Japan at peace for 260 years.
+
+Watch on YouTube: https://youtu.be/3quGzMmFPfE
+Read the full text: https://egui-jp.com/tokugawa-ieyasu-real-toranaga/</description>
+  <enclosure url="https://donsan88.github.io/japanese-history-podcast/audio/ieyasu-real-toranaga.mp3" length="22871606" type="audio/mpeg"/>
+  <guid isPermaLink="false">ieyasu-real-toranaga</guid>
+  <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
+  <itunes:duration>00:23:49</itunes:duration>
+  <itunes:episode>26</itunes:episode>
+  <itunes:explicit>false</itunes:explicit>
+</item>
 <item>
   <title>Anmin: The Kojiki, Night 3. How the Gods Were Born and the First Fire Burned</title>
   <description>Fall asleep to the night the world filled with gods. Tonight, Yoru reads on in the Kojiki: Izanagi and Izanami, their islands complete, give birth one by one to the kami of the sea and the river mouths, of the wind, the trees, the mountains and the fields. And at the very last there comes fire, and with the fire, the first death in the world. There is nothing to remember, and nothing to follow. If you drift off before the end, the story has done its work. After the story, soft rain and quiet music continue for five more minutes.
