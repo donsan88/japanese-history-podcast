@@ -5,7 +5,7 @@
     <link>https://egui-jp.com/</link>
     <atom:link href="https://donsan88.github.io/japanese-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0900</lastBuildDate>
     <description>ENN | Egui News Network reports from Japan on the side of Japanese history and culture that schools never teach: the plots, the scandals, the executions and the quiet deals behind the beautiful image of Japan. If you love Japan, this is the Japan behind the postcard, told straight in plain English. Read the full stories on Substack, and get the collected editions as books on Amazon.</description>
     <itunes:author>ENN | Egui News Network</itunes:author>
     <itunes:owner><itunes:name>Egui Japan</itunes:name><itunes:email>donsan88@gmail.com</itunes:email></itunes:owner>
@@ -13,6 +13,17 @@
     <itunes:category text="History"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+<item>
+  <title>Anmin: The Kojiki, Night 7. How Amaterasu Hid in the Cave and the Light Came Back</title>
+  <description>Fall asleep to the night the sun hid herself away in a cave of rock, and the whole world went dark. Tonight, Yoru reads on in the Kojiki: Amaterasu, grieved past bearing by her brother's wildness, shuts herself inside the Heavenly Rock-Cave, and heaven and the land below fall into darkness. The eight hundred myriad kami gather in the dry bed of the river of heaven and lay a careful plan: a great mirror of heavenly iron, five hundred jewels on a single cord, a sacred tree hung with offerings, and Ame no Uzume dancing on a sounding board until all the gods laugh together. Then the sun, drawn out by wonder at the shining face in the mirror, is led back into the open, a rope of straw drawn across the doorway behind her, and the light returns to the world. There is nothing to remember, and nothing to follow. If you drift off before the end, the story has done its work. After the story, soft rain and quiet music continue for five more minutes.
+
+Source: The Kojiki, translated by Basil Hall Chamberlain (1882), in the public domain. Tonight's reading is a gentle retelling that follows the original text. Voice: Yoru, an AI narrator (voice model: Aria), disclosed openly. Series: The Kojiki, Night 7 of 19, on Anmin, a programme of ENN | Egui News Network. Watch on YouTube: https://youtu.be/ygQj1XANKj0</description>
+  <enclosure url="https://donsan88.github.io/japanese-history-podcast/audio/anmin-kojiki-ep07.mp3" length="19653005" type="audio/mpeg"/>
+  <guid isPermaLink="false">anmin-kojiki-ep07</guid>
+  <pubDate>Tue, 15 Dec 2026 12:00:00 +0900</pubDate>
+  <itunes:duration>00:20:28</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+</item>
 <item>
   <title>Anmin: The Kojiki, Night 6. How Susanoo Swore an Oath in Heaven and Ran Wild</title>
   <description>Fall asleep to the sound of a storm god climbing to heaven. Tonight, Yoru reads on in the Kojiki: Susanoo, weeping for his mother, climbs to heaven to take his leave, and his sister Amaterasu, fearing he has come to seize her realm, meets him at the river of heaven, where the two swear an oath and children are born from a sword and from jewels. And once the oath is read in his favour, Susanoo runs wild in heaven, breaking the ridges of the rice fields and darkening the weaving hall. There is nothing to remember, and nothing to follow. If you drift off before the end, the story has done its work. After the story, soft rain and quiet music continue for five more minutes.
